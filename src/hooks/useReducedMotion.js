@@ -1,0 +1,11 @@
+import { useEffect, useState } from 'react'
+export function useReducedMotion() {
+  const [r, setR] = useState(false)
+  useEffect(() => { const m = matchMedia('(prefers-reduced-motion: reduce)'); setR(m.matches); const f = e => setR(e.matches); m.addEventListener('change', f); return () => m.removeEventListener('change', f) }, [])
+  return r
+}
+export function useIsMobile() {
+  const [m, setM] = useState(false)
+  useEffect(() => { const f = () => setM(innerWidth < 768); f(); addEventListener('resize', f); return () => removeEventListener('resize', f) }, [])
+  return m
+}

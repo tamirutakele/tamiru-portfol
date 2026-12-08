@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#05060f;color:#e6e9f8;font-family:Manrope,sans-serif;overflow-x:hidden}
+.glass{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.glow-text{background:linear-gradient(100deg,#4f7cff,#8b5cf6 50%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.4rem;border-radius:999px;font-weight:700;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}
+.btn-primary{background:linear-gradient(100deg,#4f7cff,#8b5cf6);box-shadow:0 0 30px rgba(79,124,255,.45)}
+.btn-ghost{border:1px solid rgba(255,255,255,.18)}
+.spot{position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(500px circle at var(--mx,50%) var(--my,30%),rgba(79,124,255,.13),transparent 60%)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
