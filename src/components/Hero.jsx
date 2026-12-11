@@ -16,7 +16,7 @@ export function ProfileImage({ className = '' }) {
     <div className={`relative aspect-square ${className}`}>
       <div className="absolute inset-0 pointer-events-none"><Suspense fallback={null}><ProfileScene /></Suspense></div>
       <div className="absolute inset-[16%] rounded-full p-[3px] bg-gradient-to-br from-volt via-violet to-cyan2 shadow-[0_0_60px_rgba(79,124,255,.5),0_30px_60px_rgba(0,0,0,.6)] transition-transform duration-500 hover:scale-105 hover:-rotate-2">
-        {ok ? <img src="/images/profile.png" alt="Tamiru Takele" className="w-full h-full rounded-full object-cover bg-navy" onError={() => setOk(false)} />
+        {ok ? <img src={`${import.meta.env.BASE_URL}images/profile.png`} alt="Tamiru Takele" className="w-full h-full rounded-full object-cover bg-navy" onError={() => setOk(false)} />
           : <div className="w-full h-full rounded-full bg-navy grid place-items-center text-center p-6 text-sm text-slate-300"><div><ImagePlus className="mx-auto mb-2 text-cyan2" />Add your photo at<br /><code className="text-cyan2">public/images/profile.png</code></div></div>}
       </div>
     </div>
