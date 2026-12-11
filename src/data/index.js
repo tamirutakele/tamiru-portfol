@@ -17,7 +17,7 @@ export const profile = {
   github: GH,
   linkedin: 'https://www.linkedin.com/in/tamiru-takele-922490451/',
   email: 'tamirutakele1221@gmail.com',
-  cv: '/cv/Tamiru-Takele-CV.pdf',
+  cv: `${import.meta.env.BASE_URL}cv/Tamiru-Takele-CV.pdf`,
 }
 export const nav = ['Home','About','Skills','Projects','Education','Services','Contact']
 export const interests = ['Full-Stack Web Development','Android Application Development','Database Management','Artificial Intelligence','Machine Learning','UI/UX Design']
